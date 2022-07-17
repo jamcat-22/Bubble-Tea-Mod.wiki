@@ -29,3 +29,5 @@ Flavours: apple, sweet berries, watermelon slice, cactus, cocoa beans (cactus, n
 |Cactus Bubble Tea |bobamod:cactus_boba|
 |Chocolate Milk Bubble Tea |bobamod:chocomilk_boba|
 
+## Images
+
